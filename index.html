@@ -449,7 +449,8 @@
         "dateDisplay": "19 February 2026, Friday",
         "dateISO": "2026-11-20T11:00:00+05:30",
         "timeDisplay": "11:00 AM",
-        "venueLine": "Residence, Vikaspuri"
+        "venueLine": "Residence",
+        "mapLink": "https://maps.app.goo.gl/asoWzb7JmiHFwL8NA"
       },
       {
         "title": "Mehendi Ceremony",
@@ -457,7 +458,8 @@
         "dateDisplay": "19 February 2026, Friday",
         "dateISO": "2026-11-20T18:00:00+05:30",
         "timeDisplay": "6:00 PM",
-        "venueLine": "Residence, Vikaspuri"
+        "venueLine": "Residence",
+        "mapLink": "https://maps.app.goo.gl/asoWzb7JmiHFwL8NA"
       },
       {
         "title": "Wedding Ceremony",
@@ -465,7 +467,8 @@
         "dateDisplay": "20 February 2027, Saturday",
         "dateISO": "2026-11-21T19:00:00+05:30",
         "timeDisplay": "7:00 PM",
-        "venueLine": "Kangana Grand Banquet, Delhi"
+        "venueLine": "Grand Dreams, Mayapuri",
+        "mapLink": "https://maps.app.goo.gl/ZiuWENrWikctEKPT9"
       }
     ]
   },
@@ -644,20 +647,20 @@
     <div class="max-w-6xl mx-auto">
       <div class="story-kicker mb-4">A Celebration of Love</div>
       <div class="family-detail-card">
-        <h2 class="family-detail-heading mb-6">[Engagement Ceremony, Mehndi &amp; Haldi, Wedding &amp; Family Dinner]</h2>
+        <h2 class="family-detail-heading mb-6">Mehndi &amp; Haldi, Wedding</h2>
         <div class="h-px w-full mb-7" style="background:rgba(240,216,150,.28)"></div>
         <div class="family-detail-grid">
           <div class="family-detail-col">
             <div class="family-detail-label">GROOM'S FAMILY</div>
-            <p class="family-detail-parents family-placeholder">[Groom's Parents' Names]</p>
+            <p class="family-detail-parents family-placeholder">Late Shri Pramod Aggarwal &amp; Smt. Rajni Aggarwal</p>
             <div id="familyGroomName" class="family-detail-person"></div>
-            <p class="family-detail-address family-placeholder">[Groom's Family Address]</p>
+            <p class="family-detail-address family-placeholder">Flat 203, Ashiyana Homes, IGNOU Rd, Freedom Fighters Enclave, Neb Sarai, Sainik Farm, New Delhi, Delhi 110068</p>
           </div>
           <div class="family-detail-col">
             <div class="family-detail-label">BRIDE'S FAMILY</div>
-            <p class="family-detail-parents family-placeholder">[Bride's Parents' Names]</p>
+            <p class="family-detail-parents family-placeholder">Late Shri Gulshan Kumar Tuli and Smt. Preeti Tuli </p>
             <div id="familyBrideName" class="family-detail-person"></div>
-            <p class="family-detail-address family-placeholder">[Bride's Family Address]</p>
+            <p class="family-detail-address family-placeholder">G-70, 2nd floor Vikaspuri, Delhi - 110018</p>
           </div>
         </div>
       </div>
@@ -707,13 +710,18 @@
           <p id="ceremonyDate" class="hindi-text font-body font-semibold text-xl md:text-2xl text-ink mb-1.5"></p>
           <p id="ceremonyTime" class="hindi-text text-base md:text-lg text-ink/70 mb-4 sm:mb-5"></p>
 
-          <div class="inline-flex items-center gap-2 text-sm md:text-base text-maroon/80 bg-marigold/10 px-4 py-2 rounded-full border border-marigold/20">
+          <a id="ceremonyVenueLink" href="#" target="_blank" rel="noopener noreferrer"
+             aria-label="Open ceremony location in Google Maps"
+             class="inline-flex items-center gap-2 text-sm md:text-base text-maroon/80 bg-marigold/10 px-4 py-2 rounded-full border border-marigold/20 hover:bg-marigold/20 hover:border-marigold/50 hover:shadow-md transition-all duration-300 cursor-pointer">
             <svg viewBox="0 0 24 24" class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8">
               <path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z"/>
               <circle cx="12" cy="10" r="2.4"/>
             </svg>
             <span id="ceremonyVenueLine" class="hindi-text"></span>
-          </div>
+            <svg viewBox="0 0 24 24" class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M7 17 17 7M7 7h10v10"/>
+            </svg>
+          </a>
 
           <a id="addToCalendarBtn" href="#" target="_blank" rel="noopener"
              class="mt-5 sm:mt-4 md:mt-6 inline-flex items-center gap-2 bg-maroon hover:bg-maroon-light border border-brass-light/40 transition-all duration-300 hover:shadow-[0_6px_22px_rgba(232,150,31,0.4)] text-cream text-xs md:text-sm px-4 md:px-5 py-2.5 rounded-full">
@@ -785,7 +793,7 @@
       <span class="card-corner bl"></span>
       <span class="card-corner br"></span>
       <div class="relative w-full h-[280px] sm:h-[340px] bg-marigold/10">
-        <iframe id="venueMapFrame" title="Venue location map" src="" class="w-full h-full border-0" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3501.9254250107574!2d77.1260781!3d28.6319971!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d0338eaaaaaab%3A0x83fd4346e63934a!2sThe%20Grandreams%20Luxury%20Venues!5e0!3m2!1sen!2sin!4v1796974137952!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
       </div>
       <div class="bg-white px-5 sm:px-6 py-6 flex flex-col items-center gap-4">
         <div class="text-center">
@@ -1095,6 +1103,7 @@
 
     var cardEl = document.getElementById('ceremonyCard');
     var calBtn = document.getElementById('addToCalendarBtn');
+    var venueLink = document.getElementById('ceremonyVenueLink');
     var dotsWrap = document.getElementById('ceremonyDots');
     var tabsWrap = document.getElementById('ceremonyTabs');
     var prevBtn = document.getElementById('ceremonyPrevBtn');
@@ -1181,6 +1190,11 @@
       setText('ceremonyDate', ev.dateDisplay);
       setText('ceremonyTime', ev.timeDisplay);
       setText('ceremonyVenueLine', ev.venueLine);
+      if (venueLink) {
+        venueLink.href = ev.mapLink || CONFIG.venue.mapLink || '#';
+        venueLink.setAttribute('aria-label', 'Open ' + (ev.venueLine || 'ceremony location') + ' in Google Maps');
+        venueLink.setAttribute('title', 'Open location in Google Maps');
+      }
       if (calBtn) calBtn.href = buildCalendarLink(ev);
       renderDots();
       renderTabs();
